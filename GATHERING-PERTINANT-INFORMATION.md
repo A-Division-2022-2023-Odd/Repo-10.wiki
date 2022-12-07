@@ -81,4 +81,18 @@ Introduction:
 
 ![](https://upload.wikimedia.org/wikipedia/commons/0/05/HONDA_ASIMO.jpg)
 
+Need of Poojari bot in our society:
+1. Poojari bot conduct simple tasks and support that are clearly important such as performing aarti,serving prasadam,etc
+1. It reduces human efforts.
+1. It avoids human contact which in turn helps to maintain cleanliness and sanity.
+1. In order to balance the quantity of prasadam distribution.
+1. In order to fix  proper distribution time.
+
+
+
+
+
+
+
+
 
