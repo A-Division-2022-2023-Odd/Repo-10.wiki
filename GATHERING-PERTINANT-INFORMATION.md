@@ -57,7 +57,7 @@ td
 
 SL NO | COMPONENTS USED | MECHANISM /WORKING PRINCIPLE  IDENTIFIED | LINKS
 -- | -- | -- | --
-  | ELECTRONICS | MECHANICAL |   |  
+  | ELECTRONICS/SOFTWARE | MECHANICAL |   |  
 1 |   |   |   |  
 2 |   |   |   |  
 3 |   |   |   |  
