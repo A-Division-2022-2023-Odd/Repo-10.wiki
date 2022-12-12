@@ -1,0 +1,75 @@
+# Need statement
+ A temple has many devotees visiting each day. Due to increasing no of visitors, it has become difficult to serve theertha and prasadam so the temple priests are in need for bot which would reduce thier work.
+
+## 1.1 some basic questions and answers:
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/LENOVO/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/LENOVO/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+sl.no | Questions | Answer
+-- | -- | --
+1 | what size should the bot be? | must be 2ft x 2ft
+2 | how much should the bot weight? | should be light weight
+3 | what is the budget to build the bot | should not exceed 5000
+4 | what should be the storage capacity | store 500 gm of prasad and 1/2 ltrs of theerta
+5 | should it be stationary or portable | stationary
+6 | what should be the outlook of bot | should be aesthetically pleasing
+  |   |  
+
+
+
+</body>
+
+</html>
