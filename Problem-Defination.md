@@ -226,6 +226,7 @@ sl.no | CONSTRAINTS
 
 </html>
 
+PROBLEM DEFINATION VERSION 1.2 ( Constraint version):
 
 
 
