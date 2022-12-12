@@ -228,7 +228,7 @@ sl.no | CONSTRAINTS
 
 PROBLEM DEFINATION VERSION 1.2 ( Constraint version):
 
-Design a semi-automatic prasad/theerta serving bot , which should be 2ft x 2ft in dimensions, must work 3hrs continously, should serve one person at a time and the budget to build the bot must not exceed 5000.
+Design a semi-automatic prasad/theerta serving bot which is light weight, stationary, user friendly and aesthetic. The bot which should be 2ft x 2ft in dimensions, must work 3hrs continously, should serve one person at a time and the budget to build the bot must not exceed 5000.
 
 ### 1.4 Identify the functions:
 <html xmlns:v="urn:schemas-microsoft-com:vml"
@@ -302,6 +302,10 @@ sl.no | FUNCTIONS
 </body>
 
 </html>
+
+PROBLEM DEFINATION VERSION 1.3 (Function version):
+
+Design a semi-automatic poojari bot which is user friendly, light weight, stationary and hygienic. The bot should be 2ft x 2ft in dimensions, must work 3hrs continously, should serve one person at a time and the budget to build the bot must not exceed 5000. Machine should serve prasadam and theerta, must storage facility, should has refill provision, should indicate various steps like start stop and refill and also have sensors.
 
 
 
