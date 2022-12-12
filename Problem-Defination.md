@@ -227,6 +227,7 @@ sl.no | CONSTRAINTS
 </html>
 
 PROBLEM DEFINATION VERSION 1.2 ( Constraint version):
+Design a semi-automatic prasad/theerta serving bot , which should be 2ft x 2ft in dimensions, must work 3hrs continously, should serve one person at a time and the budget to build the bot must not exceed 5000.
 
 
 
