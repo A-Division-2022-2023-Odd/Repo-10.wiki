@@ -2,3 +2,30 @@ NEED STATEMENT : POOJARI BOT : A temple in dharwad has many visitors visiting ea
 
 WHAT IS ROBOT :-
 A robot is a type of automated machine that can execute specific tasks with little or no human intervention and with speed and precision.
+
+<style> </style>
+SL NO	COMPONENTS USED	MECHANISM /WORKING PRINCIPLE  IDENTIFIED	LINKS
+ 	ELECTRONICS/SOFTWARE	MECHANICAL	 
+1	 	 	 
+2	 	 	 
+3	 	 	 
+4	 	 	 
+5	 	 	 
+6	 	 	 
+ 	 	 	 
+ 	 	 	 
+ 	 	 	 
+ 	 	 	 
+Introduction: *Robotics is the intersection science, engineering and technology that produces machines,called robots.
+
+So what exactly is a robot? A robot is a "programmable" machine that can complete a task. Robots are widely used in manufacturing, transport, space exploration, laboratory research and mass production of consumer and so on.
+
+
+Need of Poojari bot in our society:
+file:///C:/Users/HP/Downloads/Robots.webp
+Poojari bot conduct simple tasks and support that are clearly important such as performing aarti,serving prasadam,etc
+It reduces human efforts.
+It avoids human contact which in turn helps to maintain cleanliness and sanity.
+In order to balance the quantity of prasadam distribution.
+In order to fix proper distribution time.
+ 
