@@ -289,12 +289,12 @@ td
 
 sl.no | FUNCTIONS
 -- | --
-1 | Bot which serves prasadam and theerta
-2 | semi-automatic in nature
-3 | a system which has refill provision
-4 | indicate the start and end of the process
-5 | indicate when refill is requied
-6 | store prasadam and theerta
+1 | Bot which serves prasadam and theertha
+2 | Semi-automatic in nature
+3 | A system which has refill provision
+4 | Indicate the start and end of the process
+5 | Indicate when refill is requied
+6 | Store prasadam and theerta
   |  
 
 
