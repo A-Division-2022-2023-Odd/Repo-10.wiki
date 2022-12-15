@@ -61,11 +61,11 @@ td
 sl.no | Questions | Answer
 -- | -- | --
 1 | what size should the bot be? | must be 2ft x 2ft
-2 | how much should the bot weight? | should be light weight
-3 | what is the budget to build the bot | should not exceed 5000
+2 | how much should the bot weight? | Bot should be light weight
+3 | what is the budget to build the bot | Bot should not exceed 5000
 4 | what should be the storage capacity | store 500 gm of prasad and 1/2 ltrs of theerta
-5 | should it be stationary or portable | stationary
-6 | what should be the outlook of bot | should be aesthetically pleasing
+5 | should it be stationary or portable | The bot should be stationary
+6 | what should be the outlook of bot | The bot should be aesthetically pleasing
   |   |  
 
 
