@@ -53,20 +53,106 @@ td
 
 <body link="#0563C1" vlink="#954F72">
 
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/LENOVO/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/LENOVO/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+.font5
+	{color:#202124;
+	font-size:8.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;}
+.font6
+	{color:#202124;
+	font-size:10.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;}
+.font7
+	{color:#202124;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{color:#202124;
+	font-size:8.0pt;
+	font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;}
+.xl64
+	{font-size:12.0pt;}
+.xl65
+	{color:#202124;
+	font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
 
 
-SL NO | COMPONENTS USED | MECHANISM /WORKING PRINCIPLE  IDENTIFIED | LINKS
--- | -- | -- | --
-  | ELECTRONICS/SOFTWARE | MECHANICAL |   |  
-1 |   |   |   |  
-2 |   |   |   |  
-3 |   |   |   |  
+
+sl.no | components or parts used | components or parts used | mechanism or working principle identified | links
+-- | -- | -- | -- | --
+  | electronic | mechanical |   |  
+1 | ultrasonic sensor |   | It sends an ultrasonic pulse out at 40kHz which travels   through the air and if there is an obstacle or object, it will bounce back to   the sensor. | https://youtu.be/1jGvzNrtF24
+2 | arduino board |   | runs   on your computer, used to write and upload computer code to the physical   board. | https://youtu.be/ATQLZcSX0T0
+3 | servo motor |   | A servo motor   is a self-contained electrical device, that rotate parts of a machine with high   efficiency and with great precision. | https://youtu.be/nEaeq1U29rg
 4 |   |   |   |  
-5 |   |   |   |  
-6 |   |   |   |  
-  |   |   |   |  
-  |   |   |   |  
-  |   |   |   |  
   |   |   |   |  
 
 
@@ -74,6 +160,8 @@ SL NO | COMPONENTS USED | MECHANISM /WORKING PRINCIPLE  IDENTIFIED | LINKS
 </body>
 
 </html>
+
+
 
 Introduction:
                                     *Robotics is the intersection science, engineering and technology that produces machines,called robots.
