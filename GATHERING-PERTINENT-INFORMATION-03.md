@@ -9,6 +9,6 @@ It reduces human efforts.
 It avoids human contact which in turn helps to maintain cleanliness and sanity.
 In order to balance the quantity of prasadam distribution.
 In order to fix proper distribution time
-information is collected from (https://youtube.com/shorts/lsdCG3GWVes?feature=share)
+                       Information is collected from (https://youtube.com/shorts/lsdCG3GWVes?feature=share)
 
 
