@@ -187,12 +187,7 @@ All components & sub-components which are needed for your project:
 * battery
 
 REFERENCES:
-DIAGRAM
- 
-
 how sensor automatic tap work
-
- 
 
 Quick Explanation
 
@@ -236,9 +231,9 @@ Water exits- Water let through the solenoid valve comes out
 DC- Direct Current- Battery compartment
 AC- Alternate Current: Transformer connected to mains power supply
 
-Some of our automatic taps
 
 http://www.automatic-taps.com/how-automatic-tap-work.html
+
 
 
 
