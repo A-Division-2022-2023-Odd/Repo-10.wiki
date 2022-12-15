@@ -163,8 +163,8 @@ sl.no | components or parts used | components or parts used | mechanism or worki
 
 
 
-Introduction:
-                                    *Robotics is the intersection science, engineering and technology that produces machines,called robots.
+## Introduction:
+             *Robotics is the intersection science, engineering and technology that produces machines,called robots.
 *  *So what exactly is a robot? A robot is a "programmable" machine that can complete a task.* Robots are widely used in manufacturing, transport, space exploration, laboratory research and mass production of consumer and so on.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/0/05/HONDA_ASIMO.jpg)
@@ -175,6 +175,71 @@ Need of Poojari bot in our society:
 1. It avoids human contact which in turn helps to maintain cleanliness and sanity.
 1. In order to balance the quantity of prasadam distribution.
 1. In order to fix  proper distribution time.
+
+All components & sub-components which are needed for your project:
+* arduino board
+* sensors ( IR/ultrasonic)
+* led screen
+* led lights
+* breadboard
+* servo motor
+* dc pump motor
+* battery
+
+REFERENCES:
+DIAGRAM
+ 
+
+how sensor automatic tap work
+
+ 
+
+Quick Explanation
+
+An object '1' disrupts or enters the proximity sensor zone '2', the infra red sensor '3' detects the object and sends an electronic signal to the solenoid valve '5' (inside the control box) via a signal wire '4'. The solenoid valve opens up to let water supply '6' through it, and water is fed to the user '8' via the flexible hose '7' connected to the tap.
+
+DETAILED EXPLANATION
+1- Object
+
+An object i.e. hands approaches the sensor eye '3'
+The infrared proximity is triggered or disrupted once an object enters its infrared sensing zone '2'
+
+2- Infrared sensor range
+
+The proximity sensor zone is live once powered (Typical sensor range 20-26cm wide)
+
+3- Sensor eye
+
+The sensor eye part beams out infra red signal
+
+4- Sensor signal wire
+
+The sensor signal wire transfers or sends an electronic signal to the solenoid valve '5' to OPEN or CLOSE
+
+5- Solenoid valve
+
+The solenoid valve acts as a latching mechanism that restricts or allows water to flow through it.
+
+It opens up and releases water through the flexible hose '7' as soon as an electronic signal is received from the sensor '3'. The solenoid valve is always in CLOSED position, and opens up once an electronic signal is received, it goes back to CLOSED position when the object '1' leaves the infra red sensing zone '2'
+
+6- Water IN (Hot, Cold or Premix water): Entry
+
+Main water supply entry.
+
+7- Water OUT passage (Flexible hose)
+
+The flexible hose transfers water released from the solenoid valve '5' to the sensor tap '8'.
+
+8- WATER OUT: Exit
+
+Water exits- Water let through the solenoid valve comes out
+DC- Direct Current- Battery compartment
+AC- Alternate Current: Transformer connected to mains power supply
+
+Some of our automatic taps
+
+http://www.automatic-taps.com/how-automatic-tap-work.html
+
 
 
 
