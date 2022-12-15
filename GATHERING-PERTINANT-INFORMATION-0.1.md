@@ -186,7 +186,7 @@ All components & sub-components which are needed for your project:
 * dc pump motor
 * battery
 
-REFERENCES:
+### REFERENCES:
 how sensor automatic tap work
 
 Quick Explanation
