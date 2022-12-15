@@ -10,5 +10,7 @@ It avoids human contact which in turn helps to maintain cleanliness and sanity.
 In order to balance the quantity of prasadam distribution.
 In order to fix proper distribution time
                        Information is collected from (https://youtube.com/shorts/lsdCG3GWVes?feature=share)
+![image](https://user-images.githubusercontent.com/119524159/207923882-d201af53-4959-44da-b568-e8be4223b552.png)
+
 
 
