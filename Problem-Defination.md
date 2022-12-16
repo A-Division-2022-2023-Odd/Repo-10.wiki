@@ -1,5 +1,5 @@
 # Need statement
- A temple has many devotees visiting each day. Due to increasing no of visitors, it has become difficult to serve theertha and prasadam so the temple priests are in need for bot which would reduce thier work.
+ A temple has many devotees visiting each day. Due to increasing no of visitors, it has become difficult to serve theertha and prasadam so the temple priests are in need for a bot which would reduce their work.
 
 ## 1.1 some basic questions and answers:
 <html xmlns:v="urn:schemas-microsoft-com:vml"
@@ -60,10 +60,10 @@ td
 
 sl.no | Questions | Answer
 -- | -- | --
-1 | What size should the bot be? | must be 2ft x 2ft x 2ft
-2 | How much should the bot weight? | Bot should be light weight
-3 | What is the budget to build the bot | Bot should not exceed 5000
-4 | What should be the storage capacity | store 500 gm of prasad and 1/2 ltrs of theerta
+1 | What size should the bot be? | Must be 2ft x 2ft x 2ft
+2 | How much should the bot weight? | The bot should be light weight
+3 | What is the budget to build the bot | The bot should not exceed 5000 rupees
+4 | What should be the storage capacity | Should store 500 gm of prasadam and 1/2 litres of theertha
 5 | Should it be stationary or portable | The bot should be stationary
 6 | What should be the outlook of bot | The bot should be aesthetically pleasing
   |   |  
@@ -133,9 +133,9 @@ td
 
 sl.no | OBJECTIVES
 -- | --
-1 | Bot which is light weight
+1 | A Bot which is light weight
 2 | Hygienic and no contact with devotees
-3 | Outlook of bot should be aesthetically pleasing
+3 | Outlook of the bot should be aesthetically pleasing
 4 | Bot should be stationary
 5 | Bot should be user friendly
   |  
@@ -213,10 +213,10 @@ td
 sl.no | CONSTRAINTS
 -- | --
 1 | Size of the bot must be 2ft x 2ft
-2 | Budget must not exceed 5000
-3 | Must take 1 minute to serve each person
-4 | Machine should serve one person at a time
-5 | It should work for 3 hrs
+2 | The budget must not exceed 5000 rupees
+3 | The bot must take 1 minute to serve each person
+4 | The machine should serve one person at a time
+5 | It should work for 3 hours continuously
 6 | Bot should be built within 3 months
   |  
 
@@ -293,8 +293,8 @@ sl.no | FUNCTIONS
 2 | Semi-automatic in nature
 3 | A system which has refill provision
 4 | Indicate the start and end of the process
-5 | Indicate when refill is requied
-6 | Bot which serves theerta
+5 | Indicate when refill is required
+6 | Bot which serves theertha
   |  
 
 
