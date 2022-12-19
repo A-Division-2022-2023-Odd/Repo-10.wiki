@@ -66,8 +66,17 @@ sl.no | Questions | Answer
 4 | What should be the storage capacity | The bot should store 500 gm of prasadam and 1/2 litres of theertha
 5 | Should it be stationary or portable | The bot should be stationary
 6 | What should be the outlook of bot | The bot should be aesthetically pleasing
-  |   |  
-
+7 | What will be the processing time?  | The bot should serve within a minute
+8 | What will be the hygiene parameter? | The bot should have no contact with the devotee
+9 | what is the time duration you want us to prepare the bot ? | The bot should be completed within 3 months 
+10 | Does the client need refill provision? | Yes, provision to refill the bot is required
+11 | Should the bot be electric or battery based? | The bot should use electricity
+12 | How does the bot recognise client, do we have sensors? | The user input will be given
+13 | How long does the user/client prefer the bot to work?  | 3 hours continuous 
+14 | Do you need the bot to serve prasadam only or any additional task required? | The bot should serve prasadam and theertha
+15 | How much should be the storage capacity? | Store 500 grams of prasadam and 1/2 liter of theertha
+16 | Do you want an indication to refill ?  | Yes
+17 | Does the client require the bot to be automatic or semi automatic? | Semi-Automatic
 
 
 </body>
