@@ -59,7 +59,7 @@ td
 
 
 sl.no | Questions | Answer | O/F/C
--- | -- | --
+-- | -- | -- | --
 1 | What size should the bot be? | The bot must be 2ft x 2ft x 2ft    | Constraint
 2 | How much should the bot weight? | The bot should be light weight   | Objective
 3 | What is the budget to build the bot | The bot should not exceed 5000 rupees   | Constraint
