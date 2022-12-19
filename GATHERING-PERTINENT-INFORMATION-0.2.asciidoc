@@ -19,6 +19,6 @@ In order to balance the quantity of prasadam distribution.
 In order to fix proper distribution time.
 file:///C:/Users/HP/Downloads/Robots.webp 
 
-
+The component used to prepare a bot are as follows: *CONTAINER (USED FOR STORAGE PERPOSE) *I R SENSOR (USED TO SENCE A OBJECT) * BLUE,RED AND GREEN LIGHT (FOR INDICATION ) *CRANKER AND LINER  MECHANISUM( PRASAD DISPENCE) *JUMPER WIRE *D C MOTOR *PUMP *
 
  				
