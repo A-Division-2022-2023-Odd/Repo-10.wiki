@@ -221,7 +221,7 @@ td
 
 sl.no | CONSTRAINTS
 -- | --
-1 | Size of the bot must be 2ft x 2ft
+1 | Size of the bot must be 2ft x 2ft x 2ft
 2 | The budget must not exceed 5000 rupees
 3 | The bot must take 1 minute to serve each person
 4 | The machine should serve one person at a time
