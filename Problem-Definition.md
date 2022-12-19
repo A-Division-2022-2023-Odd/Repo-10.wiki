@@ -72,7 +72,7 @@ sl.no | Questions | Answer
 10 | Does the client need refill provision? | Yes, provision to refill the bot is required
 11 | Should the bot be electric or battery based? | The bot should use electricity
 12 | How does the bot recognise client, do we have sensors? | The user input will be given
-13 | How long does the user/client prefer the bot to work?  | 3 hours continuous 
+13 | How long does the user/client prefer the bot to work?  | The bot should work for 3 hours continuous 
 14 | Do you need the bot to serve prasadam only or any additional task required? | The bot should serve prasadam and theertha
 15 | How much should be the storage capacity? | Store 500 grams of prasadam and 1/2 liter of theertha
 16 | Do you want an indication to refill ?  | Yes
