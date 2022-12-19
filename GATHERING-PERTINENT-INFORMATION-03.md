@@ -11,6 +11,14 @@ In order to balance the quantity of prasadam distribution.
 In order to fix proper distribution time
                        Information is collected from (https://youtube.com/shorts/lsdCG3GWVes?feature=share)
 ![image](https://user-images.githubusercontent.com/119524159/207923882-d201af53-4959-44da-b568-e8be4223b552.png)
-
+     The component used to prepare a bot are as follows:
+  *CONTAINER (USED FOR STORAGE PERPOSE)
+  *I R SENSOR (USED TO SENCE A OBJECT)
+  *RED AND GREEN LIGHT (FOR INDICATION )
+  *ROTATING MOVER MECHANISUM( PRASAD DISPENCE)
+  *JUMPER WIRE 
+  *D C MOTOR
+  *PUMP
+  *
 
 
