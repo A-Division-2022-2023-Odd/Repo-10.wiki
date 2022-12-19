@@ -19,6 +19,16 @@ In order to fix proper distribution time
   *JUMPER WIRE 
   *D C MOTOR
   *PUMP
-  *
+  *THIN PIPE FOR THEERTHA SUPPLY FROM THE STORAGE PLACE .
+   
+
+            I Prajwal of" A" section roll no:137 of team 10 ,going to prepare a poojary bot which help the priest of temple around dharwad .
+the main function of our bot is to perform function like giving theertha and the prasad to the worshipper who attended temple.
+and the constraint of our projects are ;
+                      * Budget :5000
+                       * DURATION (WITHIN 3 MONTH)
+                      *HEIGHT(2FEET/2FEET/2FEET)
+                      *STORAGE (500 GRM PRASAD AND 1/2 LITRE THEERTHA)
+       
 
 
