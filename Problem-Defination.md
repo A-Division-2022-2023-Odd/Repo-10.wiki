@@ -60,10 +60,10 @@ td
 
 sl.no | Questions | Answer
 -- | -- | --
-1 | What size should the bot be? | Must be 2ft x 2ft x 2ft
+1 | What size should the bot be? | The bot must be 2ft x 2ft x 2ft
 2 | How much should the bot weight? | The bot should be light weight
 3 | What is the budget to build the bot | The bot should not exceed 5000 rupees
-4 | What should be the storage capacity | Should store 500 gm of prasadam and 1/2 litres of theertha
+4 | What should be the storage capacity | The bot should store 500 gm of prasadam and 1/2 litres of theertha
 5 | Should it be stationary or portable | The bot should be stationary
 6 | What should be the outlook of bot | The bot should be aesthetically pleasing
   |   |  
@@ -134,10 +134,10 @@ td
 sl.no | OBJECTIVES
 -- | --
 1 | A Bot which is light weight
-2 | Hygienic and no contact with devotees
-3 | Outlook of the bot should be aesthetically pleasing
-4 | Bot should be stationary
-5 | Bot should be user friendly
+2 | The bot should be hygienic and it should have no contact with devotees
+3 | The Outlook of the bot should be aesthetically pleasing
+4 | The bot should be stationary
+5 | The bot should be user friendly
   |  
 
 
