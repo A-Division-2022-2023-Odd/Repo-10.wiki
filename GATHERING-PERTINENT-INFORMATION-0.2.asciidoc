@@ -21,11 +21,4 @@ file:///C:/Users/HP/Downloads/Robots.webp
 
 
 
- sl.no	components used	components used	mechanism or working principle identified	links
-	electrical	mechanical		
-1				
-2				
-3				
-4				
-5				
-6				
+ 				
