@@ -58,25 +58,25 @@ td
 
 
 
-sl.no | Questions | Answer
+sl.no | Questions | Answer | O/F/C
 -- | -- | --
-1 | What size should the bot be? | The bot must be 2ft x 2ft x 2ft
-2 | How much should the bot weight? | The bot should be light weight
-3 | What is the budget to build the bot | The bot should not exceed 5000 rupees
-4 | What should be the storage capacity | The bot should store 500 gm of prasadam and 1/2 litres of theertha
-5 | Should it be stationary or portable | The bot should be stationary
-6 | What should be the outlook of bot | The bot should be aesthetically pleasing
-7 | What will be the processing time?  | The bot should serve within a minute
-8 | What will be the hygiene parameter? | The bot should have no contact with the devotee
-9 | what is the time duration you want us to prepare the bot ? | The bot should be completed within 3 months 
-10 | Does the client need refill provision? | Yes, provision to refill the bot is required
-11 | Should the bot be electric or battery based? | The bot should use electricity
-12 | How does the bot recognise client, do we have sensors? | The user input will be given
-13 | How long does the user/client prefer the bot to work?  | The bot should work for 3 hours continuous 
-14 | Do you need the bot to serve prasadam only or any additional task required? | The bot should serve prasadam and theertha
-15 | How much should be the storage capacity? | Store 500 grams of prasadam and 1/2 liter of theertha
-16 | Do you want an indication to refill ?  | Yes
-17 | Does the client require the bot to be automatic or semi automatic? | Semi-Automatic
+1 | What size should the bot be? | The bot must be 2ft x 2ft x 2ft    | Constraint
+2 | How much should the bot weight? | The bot should be light weight   | Objective
+3 | What is the budget to build the bot | The bot should not exceed 5000 rupees   | Constraint
+4 | What should be the storage capacity | The bot should store 500 gm of prasadam and 1/2 litres of theertha   | Constraint
+5 | Should it be stationary or portable | The bot should be stationary    | Objective
+6 | What should be the outlook of bot | The bot should be aesthetically pleasing   | Objective
+7 | What will be the processing time?  | The bot should serve within a minute  | Constraint
+8 | What will be the hygiene parameter? | The bot should have no contact with the devotee   | Objective 
+9 | what is the time duration you want us to prepare the bot ? | The bot should be completed within 3 months | Constraint
+10 | Does the client need refill provision? | Yes, provision to refill the bot is required  | Objective
+11 | Should the bot be electric or battery based? | The bot should use electricity | Function 
+12 | How does the bot recognise client, do we have sensors? | The user input will be given | Function 
+13 | How long does the user/client prefer the bot to work?  | The bot should work for 3 hours continuous | Constraint
+14 | Do you need the bot to serve prasadam only or any additional task required? | The bot should serve prasadam and theertha | Function 
+15 | How much should be the storage capacity? | Store 500 grams of prasadam and 1/2 liter of theertha | Constraint 
+16 | Do you want an indication to refill ?  | Yes | Function
+17 | Does the client require the bot to be automatic or semi automatic? | Semi-Automatic | Function
 
 
 </body>
@@ -237,7 +237,7 @@ sl.no | CONSTRAINTS
 
 PROBLEM DEFINATION VERSION 1.2 ( Constraint version):
 
-Design a semi-automatic prasad/theerta serving bot which is light weight, stationary, user friendly and aesthetic. The bot which should be 2ft x 2ft in dimensions, must work 3hrs continously, should serve one person at a time and the budget to build the bot must not exceed 5000.
+Design a semi-automatic prasadam/theerta serving bot which is light weight, stationary, user friendly and aesthetic. The bot which should be 2ft x 2ft in dimensions, must work 3hrs continously, should serve one person at a time and the budget to build the bot must not exceed 5000.
 
 ### 1.4 Identify the functions:
 <html xmlns:v="urn:schemas-microsoft-com:vml"
