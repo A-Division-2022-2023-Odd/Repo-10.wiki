@@ -13,7 +13,22 @@ In order to fix proper distribution time
 ![image](https://user-images.githubusercontent.com/119524159/207923882-d201af53-4959-44da-b568-e8be4223b552.png)
      The component used to prepare a bot are as follows:
   *CONTAINER (USED FOR STORAGE PERPOSE)
-  *I R SENSOR (USED TO SENCE A OBJECT)
+  *I R SENSOR (USED TO SENCE A OBJECT)Need of Poojari bot in our society:
+
+Poojari bot conduct simple tasks and support that are clearly important such as performing aarti,serving prasadam,etc
+It reduces human efforts.
+It avoids human contact which in turn helps to maintain cleanliness and sanity.
+In order to balance the quantity of prasadam distribution.
+In order to fix proper distribution time.
+All components & sub-components which are needed for your project:*arduino board
+*
+*sensors ( IR/ultrasonic)
+*led screen
+*led lights
+*breadboard
+*servo motor
+*dc pump motor
+*battery
   *RED AND GREEN LIGHT (FOR INDICATION )
   *ROTATING MOVER MECHANISUM( PRASAD DISPENCE)
   *JUMPER WIRE 
@@ -31,4 +46,6 @@ and the constraint of our projects are ;
                       *STORAGE (500 GRM PRASAD AND 1/2 LITRE THEERTHA)
                       *STABLE /STATIONARY.   
 
+THE MECHANISM USED IN MY DIAGRAM AS FOLLOW ;
+*ROTATE MOVER MECHANISM (FOR DISPENCE FOR PRASADA)
 
