@@ -1,4 +1,4 @@
-## 2.1ESTABLISHING FUNCTIONS:
+## 2.1 ESTABLISHING FUNCTIONS:
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -86,14 +86,14 @@ remove hand from theertha unit | indicate the process is completed
 </html>
 
 
-## 2.2FUNCTION TREE
+## 2.2 FUNCTION TREE
 
 ![image](https://user-images.githubusercontent.com/119425542/208965511-a1ee9268-d3b2-4add-8257-cea5b39bc7e1.png)
 
-## 2.3Establishing means : Morphological chart
+## 2.3 Establishing means : Morphological chart
 ![s](https://user-images.githubusercontent.com/119550618/208977626-bd3efa4b-bac5-44e1-9c6f-776e83f179da.png)
 
-## 2.4Sub systems identified:
+## 2.4 Sub systems identified:
 1. Indication unit
 1. Storage unit
 1. Dispensing unit
