@@ -90,6 +90,10 @@ FUNCTION TREE
 
 ![image](https://user-images.githubusercontent.com/119425542/208965511-a1ee9268-d3b2-4add-8257-cea5b39bc7e1.png)
 
+## Establishing means : Morphological chart
+![s](https://user-images.githubusercontent.com/119550618/208977626-bd3efa4b-bac5-44e1-9c6f-776e83f179da.png)
+
+
 
 
 
