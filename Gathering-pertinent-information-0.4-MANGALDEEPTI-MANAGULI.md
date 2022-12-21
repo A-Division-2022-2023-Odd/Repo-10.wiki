@@ -9,6 +9,17 @@ WHY TO USE A ROBOT ?
 A 400-year-old temple in Japan is attempting to hot-wire interest in Buddhism with a robotic priest. The android Kannon, based on the Buddhist deity of mercy, preaches sermons at Kodaiji temple in Kyoto, and its human colleagues predict that with artificial intelligence (AI), it could one day acquire unlimited wisdom.
 
 The adult-sized robot was put into service earlier this year and is able to move its torso, arms and head. But only its hands, face and shoulders are covered in silicone to replicate human skin.
+All components & sub-components which are needed for your project:
+
+* arduino board
+* sensors ( IR/thermo)
+* led screen
+* led lights
+* breadboard
+* power socket
+* dc motor
+* battery
+* relay
 
 TYPES OF POOJARI BOT 
 1)
