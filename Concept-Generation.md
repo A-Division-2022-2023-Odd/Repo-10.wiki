@@ -85,6 +85,6 @@ remove hand from theertha unit | indicate the process is completed
 
 </html>
 
-![image](https://user-images.githubusercontent.com/119425542/208964908-fa961c16-0cbd-40af-84fa-fbe716baa102.png)
+
 
 
