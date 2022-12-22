@@ -541,5 +541,163 @@ TOTAL | -8 |  
 </body>
 
 </html>
+### INTERACTION DETAILS 
+
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/manga/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/manga/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid #CCCCCC;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	white-space:normal;}
+.xl66
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	border:1.0pt solid #CCCCCC;
+	white-space:normal;}
+.xl67
+	{color:red;
+	font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid black;
+	background:#EFEFEF;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl68
+	{font-size:10.0pt;
+	font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	background:#EFEFEF;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl69
+	{font-size:10.0pt;
+	font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid black;
+	background:#EFEFEF;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl70
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	background:#EFEFEF;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl71
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	white-space:normal;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+indicating   unit | turn   on the system | indicate   the hand is sensed | indicate   the prasad is dispensed | indicate   the process is completed
+-- | -- | -- | -- | --
+Spatial | yes | yes | yes | yes
+Data | yes | no | yes | yes
+Material | no | no | no | no
+  |   |   |   |  
+  |   |   |   |  
+storage   unit | store   prasada | Store   theertha | check   the availability of prasadam/theertha |  
+Spatial | yes | no | yes |  
+Data | no | no | yes |  
+Material | yes | no | yes |  
+  |   |   |   |  
+dispensing   system | move   prasada from storge unit to dispensing area | move   theertha from storage unit to dispensing unit | dispensing   prasad /theertha |  
+Spatial | yes | no | yes |  
+Data | yes | no | no |  
+Material | yes | no | yes |  
+  |   |   |   |  
+refill   system | indicate   of refill | refill   prasad | refill   theertha |  
+Spatial | yes | yes | yes |  
+Data | yes | no | no |  
+Material | yes | yes | yes |  
+
+
+
+</body>
+
+</html>
+
 
 
