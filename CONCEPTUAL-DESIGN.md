@@ -134,7 +134,13 @@ theertha serving and prasad serving - crank and rocker mechanism
 
 DESIGN 4 :
 theertha serving - crank slider mechanism
-![Screenshot_20221222-104243_Gallery](https://user-images.githubusercontent.com/119425542/209062742-521d4fd3-8077-44bc-9a08-9c5d998305fb.jpg)
 
 
 
+![20221222_133332](https://user-images.githubusercontent.com/119425542/209087728-2d8c8f26-9874-42b4-b216-375cea817482.jpg)
+
+
+
+DESIGN 5 : 
+
+![20221222_133323](https://user-images.githubusercontent.com/119425542/209087861-f6322694-c08a-43b5-97c8-e80999070087.jpg)
