@@ -230,11 +230,11 @@ td
 
 OBJECTIVES | DESIGN 1 | JUSTIFICATION
 -- | -- | --
-WEIGHT | - | the module is too heavy
-HYGINE PARAMETER | + | has contact with devotee ,has a button for theertha
-OUTLOOK | 0 | looks practical
-EASY TO USE | + | easy to use, has a button for the theertha
-MOBILITY | 0 | is almost immobile
+WEIGHT | - | The module is too heavy
+HYGINE PARAMETER | + | Has contact with devotee, has a button for theertha
+OUTLOOK | 0 | Looks practical
+EASY TO USE | + | Easy to use, has a button for the theertha
+MOBILITY | 0 | Is almost immobile
 SCORE + | 13 |  
 SCORE - | -5 |  
 TOTAL | 8 |  
@@ -307,11 +307,11 @@ td
 
 OBEJECTIVES | DESIGN 2 | JUSTIFICATION
 -- | -- | --
-WEIGHT | - | the module is too heavy
-HYGINE PARAMETER | + | has no contact with the devotee
-OUTLOOK | + | looks appealing
-EASY TO USE | ++ | very easy to use
-MOBILITY | 0 | is immobile
+WEIGHT | - | The module is too heavy
+HYGINE PARAMETER | + | Has no contact with the devotee
+OUTLOOK | + | Looks appealing
+EASY TO USE | ++ | Very easy to use
+MOBILITY | 0 | Is immobile
 SCORE + | 32 |  
 SCORE - | -5 |  
 TOTAL | 27 |  
@@ -458,10 +458,10 @@ td
 OBJECTIVES | DESIGN 4 | JUSTIFICATION
 -- | -- | --
 WEIGHT | + | Is very lightweight
-HYGINE PARAMETER | - | its not that hygienic
-OUTLOOK | -- | it is a two piece design doesn’t look appealing
-EASY TO USE | 0 | very easy to use
-MOBILITY | ++ | very lightweight,can be moved from one spot to another easily
+HYGINE PARAMETER | - | Its not that hygienic
+OUTLOOK | -- | It is a two piece design doesn’t look appealing
+EASY TO USE | 0 | Very easy to use
+MOBILITY | ++ | Very lightweight,can be moved from one spot to another easily
 SCORE + | 13 |  
 SCORE - | -23 |  
 TOTAL | -10 |  
