@@ -231,7 +231,7 @@ td
 OBJECTIVES | DESIGN 1 | JUSTIFICATION
 -- | -- | --
 WEIGHT | - | The module is too heavy
-HYGINE PARAMETER | + | Has contact with devotee, has a button for theertha
+HYGINE PARAMETER | + | Has physical contact with devotee, has a button for theertha
 OUTLOOK | 0 | Looks practical
 EASY TO USE | + | Easy to use, has a button for the theertha
 MOBILITY | 0 | Is almost immobile
