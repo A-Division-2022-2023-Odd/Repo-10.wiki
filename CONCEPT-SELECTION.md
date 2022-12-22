@@ -1,4 +1,23 @@
+### DESIGNS 
+ DESIGN 1 : 
+
+![20221221_230645](https://user-images.githubusercontent.com/119425542/209068530-2a22378b-13de-4b42-a41e-9dbfa233e700.jpg)
+
+DESIGN 2 : 
+
+![20221221_123003 (1)](https://user-images.githubusercontent.com/119425542/209068762-4f8ae692-7e8f-4e83-8442-0566282f3e4a.jpg)
+
+DESIGN 3:
+![Screenshot_20221222-104243_Gallery](https://user-images.githubusercontent.com/119425542/209068837-e30e09d1-84f8-48a5-95d9-001bc579a2d7.jpg)
+
+DESIGN 4:
+
+![IMG-20221221-WA0015](https://user-images.githubusercontent.com/119425542/209068922-d4a57c4c-608c-45fe-8d76-4b0ac31d2cdf.jpg)
+
+
 ### OBJECTIVES 
+
+
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
