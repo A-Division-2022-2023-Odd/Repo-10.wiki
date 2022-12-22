@@ -99,6 +99,25 @@ remove hand from theertha unit | indicate the process is completed
 1. Dispensing unit
 1. Refill unit
 
+### DESIGNS 
+DESIGN 1 : 
+MECHANISMS USED :
+For theertha serving - dc pump mechanism 
+
+
+For prasad serving - conveyer belt mechanism 
+
+![20221221_123003 (1)](https://user-images.githubusercontent.com/119425542/209059984-d9b1f77e-78ae-4938-b20e-664d1fa70c4d.jpg)
+
+
+
+
+
+DESIGN 2:
+MECHANISMS USED :
+Theertha serving-hand sanitizer mechanism
+
+prasad seving - rotatary mechanism 
 
 
 
@@ -106,9 +125,16 @@ remove hand from theertha unit | indicate the process is completed
 
 
 
+![20221221_230645](https://user-images.githubusercontent.com/119425542/209059982-af250763-2e79-48ad-9017-31592c05ebd0.jpg)
 
+DESIGN 3 : 
+theertha serving and prasad serving - crank and rocker mechanism 
 
+![IMG-20221221-WA0015](https://user-images.githubusercontent.com/119425542/209059983-2e837a0e-c518-4b5f-9ff1-de73a2310453.jpg)
 
+DESIGN 4 :
+theertha serving - crank slider mechanism
+![Screenshot_20221222-104243_Gallery](https://user-images.githubusercontent.com/119425542/209062742-521d4fd3-8077-44bc-9a08-9c5d998305fb.jpg)
 
 
 
