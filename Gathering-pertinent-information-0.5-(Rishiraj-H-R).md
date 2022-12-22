@@ -1,6 +1,5 @@
 # NEED STATEMENT : 
-POOJARI BOT :
-Need statement: A temple in Dharwad has many visitors visiting each day. the temple priest is in need for performing some tasks such as sing and perform arthi with lamps and agarbatti , serve theertha etc.
+POOJARI BOT : A temple in Dharwad has many visitors visiting each day. the temple priest is in need for performing some tasks such as sing and perform arthi with lamps and agarbatti , serve theertha etc.
 
 
 Introduction: Robotics is the intersection science, engineering and technology that produces machines,called robots.
