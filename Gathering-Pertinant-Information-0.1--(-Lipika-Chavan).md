@@ -149,10 +149,10 @@ td
 sl.no | components or parts used | components or parts used | mechanism or working principle identified | links
 -- | -- | -- | -- | --
   | electronic | mechanical |   |  
-1 | ultrasonic sensor |   | It sends an ultrasonic pulse out at 40kHz which travels   through the air and if there is an obstacle or object, it will bounce back to   the sensor. | https://youtu.be/1jGvzNrtF24
+1 | thermo sensor |   | A temperature sensor is a device used to measure temperature.  | https://youtu.be/w3Hfj2kMrGo
 2 | arduino board |   | runs   on your computer, used to write and upload computer code to the physical   board. | https://youtu.be/ATQLZcSX0T0
-3 | servo motor |   | A servo motor   is a self-contained electrical device, that rotate parts of a machine with high   efficiency and with great precision. | https://youtu.be/nEaeq1U29rg
-4 |   |   |   |  
+3 | dc motor |   |A DC motor is an electrical machine that converts electrical energy into mechanical energy. | https://youtu.be/LAtPHANEfQo
+4 |  relay |   |  Relays are electrically operated switches that open and close the circuits by receiving electrical signals from outside sources. | https://youtu.be/1_YfuH_AcxQ
   |   |   |   |  
 
 
