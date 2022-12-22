@@ -63,7 +63,7 @@ sl.no | Questions | Answer | O/F/C
 1 | What size should the bot be? | The bot must be 2ft x 2ft x 2ft    | Constraint
 2 | How much should the bot weight? | The bot should be light weight   | Objective
 3 | What is the budget to build the bot | The bot should not exceed 5000 rupees   | Constraint
-4 | What should be the storage capacity | The bot should store 500 gm of prasadam and 1/2 litres of theertha   | Constraint
+4 | What should be the storage capacity | The bot should store 500 gm of prasadam and 1/2 litres of theertha   | Function
 5 | Should it be stationary or portable | The bot should be stationary    | Objective
 6 | What should be the outlook of bot | The bot should be aesthetically pleasing   | Objective
 7 | What will be the processing time?  | The bot should serve within a minute  | Constraint
