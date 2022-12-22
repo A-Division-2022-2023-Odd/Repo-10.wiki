@@ -9,10 +9,10 @@ So what exactly is a robot? A robot is a "programmable" machine that can complet
 Need of Poojari bot in our society:
 
 Simple activities that are obviously significant, like performing aarti and serving prasadam, are carried out by Poojari Bot.
-1 It minimises human labour.
-2 It prevents human interaction, which aids in keeping things tidy and rational.
-3 To balance the distribution of prasadam's quantity.
-4 To determine the right distribution time.
+1. It minimises human labour.
+2. It prevents human interaction, which aids in keeping things tidy and rational.
+3. To balance the distribution of prasadam's quantity.
+4. To determine the right distribution time.
 
 
 1- Object
