@@ -1,4 +1,4 @@
-NEED STATEMENT : 
+# NEED STATEMENT : 
 POOJARI BOT : A temple in Dharwad has many visitors visiting each day. the temple priest is in need for performing some tasks such as sing and perform arthi with lamps and agarbatti , serve theertha etc.
 
 
@@ -11,7 +11,6 @@ Need of Poojari bot in our society:
 Simple activities that are obviously significant, like performing aarti and serving prasadam, are carried out by Poojari Bot.
 1 It minimises human labour.
 2 It prevents human interaction, which aids in keeping things tidy and rational.
-
 3 To balance the distribution of prasadam's quantity.
 4 To determine the right distribution time.
 
