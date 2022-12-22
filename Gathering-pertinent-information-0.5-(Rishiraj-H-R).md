@@ -14,7 +14,7 @@ Simple activities that are obviously significant, like performing aarti and serv
 
 3 To balance the distribution of prasadam's quantity.
 4 To determine the right distribution time.
-\
+
 
 1- Object
 
