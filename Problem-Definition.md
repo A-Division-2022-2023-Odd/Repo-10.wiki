@@ -1,4 +1,4 @@
-# Need statement
+# Need statement:
  A temple has many devotees visiting each day. Due to increasing no of visitors, it has become difficult to serve theertha and prasadam so the temple priests are in need for a bot which would reduce their work.
 
 ## 1.1 some basic questions and answers:
