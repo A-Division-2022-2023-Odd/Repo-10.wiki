@@ -21,7 +21,7 @@ In order to balance the quantity of prasadam distribution.
 In order to fix proper distribution time.
 file:///C:/Users/HP/Downloads/Robots.webp 
 
-The component used to prepare a bot are as follows: *CONTAINER (USED FOR STORAGE PERPOSE) *I R SENSOR (USED TO SENCE A OBJECT) * BLUE,RED AND GREEN LIGHT (FOR INDICATION ) *CRANKER AND LINER  MECHANISUM( PRASAD DISPENCE) *JUMPER WIRE *D C MOTOR *PUMP *
+The component used to prepare a bot are as follows: *CONTAINER (USED FOR STORAGE PERPOSE) *I R SENSOR (USED TO SENCE A OBJECT) * BLUE,RED AND GREEN LIGHT (FOR INDICATION ) *CRANK AND ROCKERS  MECHANISUM( PRASAD DISPENCE) *JUMPER WIRE *D C MOTOR *PUMP *
 
 we are going to prepare a poojary bot which help the priest of temple around dharwad .
 the main function of our bot is to perform function like dispensing theertha and the prasad to the worshipper who attended temple. and the constraint of our projects are ; * Budget around 5000 * DURATION (WITHIN 3 MONTH) *HEIGHT(2*2*2) *STORAGE (500 GRM PRASAD AND 1/2 LITRE THEERTHA)
