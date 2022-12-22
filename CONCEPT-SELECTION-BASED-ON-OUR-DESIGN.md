@@ -16,6 +16,11 @@ DESIGN 4:
 
 ![IMG-20221221-WA0015](https://user-images.githubusercontent.com/119425542/209068922-d4a57c4c-608c-45fe-8d76-4b0ac31d2cdf.jpg)
 
+DESIGN 5:
+![20221222_133323](https://user-images.githubusercontent.com/119425542/209088380-06e43133-0f7c-417e-8fc6-a57a129e7051.jpg)
+
+
+
 
 ### OBJECTIVES 
 
