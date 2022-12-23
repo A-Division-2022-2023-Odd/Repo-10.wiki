@@ -542,6 +542,21 @@ TOTAL | -8 |  
 
 </html>
 
+### SELECTED DESIGN 
+DESIGN NUMBER 2:
+
+
+
+
+![20221221_123003 (1)](https://user-images.githubusercontent.com/119425542/209088920-ca2f8f9f-a4eb-48b5-8378-a4cd34841d6f.jpg)
+
+### PRODUCT ARCHITECTURE:
+
+
+
+
+
+![EXPLO](https://user-images.githubusercontent.com/119425542/209396970-4855dc51-dd7d-4beb-b1c7-0811bc955348.png)
 
 ###  INTERACTION DETAILS 
 
@@ -701,10 +716,3 @@ Material | yes | yes | yes |  
 
 </html>
 
-### SELECTED DESIGN 
-DESIGN NUMBER 2:
-
-
-
-
-![20221221_123003 (1)](https://user-images.githubusercontent.com/119425542/209088920-ca2f8f9f-a4eb-48b5-8378-a4cd34841d6f.jpg)
