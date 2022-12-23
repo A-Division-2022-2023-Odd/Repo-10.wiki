@@ -67,7 +67,7 @@ sl.no | Questions | Answer | O/F/C
 7 | What will be the processing time?  | The bot should serve within a minute  | Constraint
 8 | What will be the hygiene parameter? | The bot should have no contact with the devotee   | Objective 
 9 | what is the time duration you want us to prepare the bot ? | The bot should be completed within 3 months | Constraint
-10 | Does the client need refill provision? | Yes, provision to refill the bot is required  | Objective
+10 | Does the client need refill provision? | Yes, provision to refill the bot is required  | Function
 11 | Should the bot be electric or battery based? | The bot should use electricity | Function 
 12 | How does the bot recognise client, do we have sensors? | The user input will be given | Function 
 13 | How long does the user/client prefer the bot to work?  | The bot should work for 3 hours continuous | Constraint
