@@ -81,7 +81,7 @@ td
 
 OBEJECTIVES | WEIGHTS
 -- | --
-WEIGHT | 5
+LIGHTWEIGHT | 5
 HYGINE PARAMETER | 9
 OUTLOOK | 7
 EASY TO USE | 8
@@ -151,9 +151,9 @@ td
 
 
 
-OBEJECTIVES | WEIGHTS | DESIGN 1 | DESIGN 2 | DESIGN 3 | DESIGN 4 | DESIGN 5
+OBJECTIVES | WEIGHTS | DESIGN 1 | DESIGN 2 | DESIGN 3 | DESIGN 4 | DESIGN 5
 -- | -- | -- | -- | -- | -- | --
-WEIGHT | 5 | - | - | DATUM | + | +
+LIGHTWEIGHT | 5 | - | - | DATUM | + | +
 HYGINE PARAMETER | 9 | + | + | DATUM | - | -
 OUTLOOK | 7 | 0 | + | DATUM | -- | 0
 EASY TO USE | 8 | + | ++ | DATUM | 0 | -
@@ -227,7 +227,7 @@ td
 
 OBJECTIVES | DESIGN 1 | JUSTIFICATION
 -- | -- | --
-WEIGHT | - | The module is too heavy
+LIGHTWEIGHT | - | The module is too heavy
 HYGINE PARAMETER | + | Has physical contact with devotee, has a button for theertha
 OUTLOOK | 0 | Looks practical
 EASY TO USE | + | Easy to use, has a button for the theertha
@@ -303,7 +303,7 @@ td
 
 OBEJECTIVES | DESIGN 2 | JUSTIFICATION
 -- | -- | --
-WEIGHT | - | The module is too heavy
+LIGHTWEIGHT | - | The module is too heavy
 HYGINE PARAMETER | + | Has no contact with the devotee
 OUTLOOK | + | Looks appealing
 EASY TO USE | ++ | Very easy to use
@@ -377,7 +377,7 @@ td
 
 OBJECTIVES | DESIGN 3 | JUSTIFICATION
 -- | -- | --
-WEIGHT | DATUM | for reference
+LIGHTWEIGHT | DATUM | for reference
 HYGINE PARAMETER | DATUM | for reference
 OUTLOOK | DATUM | for reference
 EASY TO USE | DATUM | for reference
@@ -452,7 +452,7 @@ td
 
 OBJECTIVES | DESIGN 4 | JUSTIFICATION
 -- | -- | --
-WEIGHT | + | Is very lightweight
+LIGHTWEIGHT | + | Is very lightweight
 HYGINE PARAMETER | - | Its not that hygienic
 OUTLOOK | -- | It is a two piece design doesn’t look appealing
 EASY TO USE | 0 | Very easy to use
@@ -527,7 +527,7 @@ td
 
 OBJECTIVES | DESIGN 5 | JUSTIFICATION
 -- | -- | --
-WEIGHT | + | it is a very light weight module
+LIGHTWEIGHT | + | it is a very light weight module
 HYGINE PARAMETER | - | has a hand pump mechanism for the   theertha and has contact with the devotee
 OUTLOOK | 0 | looks practical
 EASY TO USE | - | not easy to use
