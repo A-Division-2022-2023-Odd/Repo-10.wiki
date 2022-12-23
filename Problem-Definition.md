@@ -74,7 +74,7 @@ sl.no | Questions | Answer | O/F/C
 12 | How does the bot recognise client, do we have sensors? | The user input will be given | Function 
 13 | How long does the user/client prefer the bot to work?  | The bot should work for 3 hours continuous | Constraint
 14 | Do you need the bot to serve prasadam only or any additional task required? | The bot should serve prasadam and theertha | Function 
-15 | How much should be the storage capacity? | Store 500 grams of prasadam and 1/2 liter of theertha | Constraint 
+15 | How much should be the storage capacity? | Store 500 grams of prasadam and 1/2 litre of theertha | Constraint 
 16 | Do you want an indication to refill ?  | Yes | Function
 17 | Does the client require the bot to be automatic or semi automatic? | Semi-Automatic | Function
 
