@@ -1,7 +1,6 @@
 ENGINEERING EXPLORATION 
 TEAM 10 INFORMATION 
-<html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
 
@@ -13,20 +12,56 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/manga/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/manga/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+-->
+</style>
 </head>
 
 <body link="#0563C1" vlink="#954F72">
 
 
 
-SL.NO | NAME | ROLL NO | PHONE NUMBER
--- | -- | -- | --
-1 | Mangaldeepti managuli | 129 | 9483924263
-2 | Lipika chavan | 169 | 9380822138
-3 | Rishiraj H R | 152 | 9380254578
-4 | Ajeet | 116 | 7483000926
-5 | Prajwal | 137 | 8197357834
+SL.NO | NAME | USN
+-- | -- | --
+1 | Mangaldeepti managuli | 01fe22bme030
+2 | Lipika chavan | 01fe22bbt020
+3 | Rishiraj H R | 01fe22bar016
+4 | Ajeet | 01fe22bcv017
+5 | Prajwal | 01fe22bme038
 
 
 
