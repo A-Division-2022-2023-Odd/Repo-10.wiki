@@ -5,7 +5,8 @@
 
 DESIGN 2 : 
 
-![20221221_123003 (1)](https://user-images.githubusercontent.com/119425542/209068762-4f8ae692-7e8f-4e83-8442-0566282f3e4a.jpg)
+
+![20221225_185048](https://user-images.githubusercontent.com/119425542/209478429-9098678d-a32e-412f-95ce-6804ccbed67b.jpg)
 
 DESIGN 3:
 
@@ -547,8 +548,8 @@ DESIGN NUMBER 2:
 
 
 
+![20221225_185048](https://user-images.githubusercontent.com/119425542/209478429-9098678d-a32e-412f-95ce-6804ccbed67b.jpg)
 
-![20221221_123003 (1)](https://user-images.githubusercontent.com/119425542/209088920-ca2f8f9f-a4eb-48b5-8378-a4cd34841d6f.jpg)
 
 ### PRODUCT ARCHITECTURE:
 
