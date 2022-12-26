@@ -555,9 +555,10 @@ DESIGN NUMBER 2:
 
 
 
+![image](https://user-images.githubusercontent.com/119425542/208965511-a1ee9268-d3b2-4add-8257-cea5b39bc7e1.png)
 
 
-![EXPLO](https://user-images.githubusercontent.com/119425542/209396970-4855dc51-dd7d-4beb-b1c7-0811bc955348.png)
+
 
 ###  INTERACTION DETAILS 
 
