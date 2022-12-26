@@ -61,12 +61,12 @@ sl.no | Questions | Answer | O/F/C
 1 | What size should the bot be? | The bot must be 2ft x 2ft x 2ft    | Constraint
 2 | How much should the bot weight? | The bot should be light weight   | Objective
 3 | What is the budget to build the bot | The bot should not exceed 5000 rupees   | Constraint
-4 | What should be the storage capacity | The bot should store 500 gm of prasadam and 1/2 litres of theertha   | Constraint
-5 | Should it be stationary or portable | The bot should be stationary    | Objective
+4 | What should be the storage capacity of the bot | The bot should store 500 gm of prasadam and 1/2 litres of theertha   | Constraint
+5 | Should bot be stationary or portable | The bot should be stationary    | Objective
 6 | What should be the outlook of bot | The bot should be aesthetically pleasing   | Objective
 7 | What will be the processing time?  | The bot should serve within a minute  | Constraint
-8 | What will be the hygiene parameter? | The bot should have no contact with the devotee   | Objective 
-9 | what is the time duration you want us to prepare the bot ? | The bot should be completed within 3 months | Constraint
+8 | What will be the hygiene parameter? | The bot should have no direct  contact with the devotee   | Objective 
+9 | what is the time duration to prepare the the bot ? | The bot should be completed within 3 months | Constraint
 10 | Does the client need refill provision? | Yes, provision to refill the bot is required  | Function
 11 | Should the bot be electric or battery based? | The bot should use electricity | Function 
 12 | How does the bot recognise client, do we have sensors? | The user input will be given | Function 
