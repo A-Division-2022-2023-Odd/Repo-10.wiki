@@ -564,6 +564,23 @@ DESIGN NUMBER 2:
 
 ![209493710-88eadba2-0807-456e-9734-6ff537c91bb7](https://user-images.githubusercontent.com/119517425/209495485-f1458f42-6b8f-4524-8a51-7491ba192a95.png)
 
+### SUBSYSTEMS 
+
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+SL. No. | Subsystem
+-- | --
+1 | indicating
+2 | storing
+3 | dispensing
+4 | refilling
+
+<!--EndFragment-->
+</body>
+</html>
+
 
 
 
