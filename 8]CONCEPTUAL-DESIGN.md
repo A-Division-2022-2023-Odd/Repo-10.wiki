@@ -74,8 +74,7 @@ place hand in theertha unit | sense hand
   | move the theertha from storage area to dispensing area
   | dispense theertha
   | indicate theertha has been dispensed
-remove hand from theertha unit | indicate the process is completed
-  |  
+remove hand from theertha unit | indicate the process is completed  
 
 
 
@@ -98,9 +97,9 @@ remove hand from theertha unit | indicate the process is completed
 
 ## 2.4 Sub systems identified:
 1. Indication unit
-1. Storage unit
-1. Dispensing unit
-1. Refill unit
+2. Storage unit
+3. Dispensing unit
+4. Refill unit
 
 ### DESIGNS 
 DESIGN 1 : 
