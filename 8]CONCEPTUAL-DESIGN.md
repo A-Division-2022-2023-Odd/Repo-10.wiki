@@ -144,5 +144,5 @@ theertha serving - crank slider mechanism
 
 
 DESIGN 5 : 
-Mechanism used - For theertha - Flap valve  
+Mechanism used - For theertha - Flap valve - For prasadam - Hydraulics 
 ![20221222_133323](https://user-images.githubusercontent.com/119425542/209087861-f6322694-c08a-43b5-97c8-e80999070087.jpg)
