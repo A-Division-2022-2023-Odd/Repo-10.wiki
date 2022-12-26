@@ -68,7 +68,6 @@ place hand in prasadam unit | sense hand
   | indicate the prasadam has been dispenced
 remove hand from prasadam unit | indicate the process is completed
 **** | ****
-turn on the system | indicate the system is on
 fill theertha | store theertha
 place hand in theertha unit | sense hand
   | indicate the hand is sensed
