@@ -89,8 +89,15 @@ remove hand from theertha unit | indicate the process is completed
 
 ![image](https://user-images.githubusercontent.com/119425542/208965511-a1ee9268-d3b2-4add-8257-cea5b39bc7e1.png)
 
+Clustering:
+![Screenshot (7)](https://user-images.githubusercontent.com/119550618/209493710-88eadba2-0807-456e-9734-6ff537c91bb7.png)
+
 ## 2.3 Establishing means : Morphological chart
 ![s](https://user-images.githubusercontent.com/119550618/208977626-bd3efa4b-bac5-44e1-9c6f-776e83f179da.png)
+
+
+
+
 
 ## 2.4 Sub systems identified:
 1. Indication unit
