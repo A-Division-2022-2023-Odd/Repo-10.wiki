@@ -230,9 +230,10 @@ OBJECTIVES | DESIGN 1 | JUSTIFICATION
 -- | -- | --
 LIGHTWEIGHT | - | The module is too heavy
 HYGINIC | + | Has physical contact with devotee, has a button for theertha
-OUTLOOK | 0 | Looks practical
+OUTLOOK | 0 | Looks good 
 EASY TO USE | + | Easy to use, has a button for the theertha
 STATIONARY | 0 | Is almost immobile
+SEMI AUTOMATIC | 0 | It is automatic 
 SCORE + | 13 |  
 SCORE - | -5 |  
 TOTAL | 8 |  
@@ -306,9 +307,10 @@ OBEJECTIVES | DESIGN 2 | JUSTIFICATION
 -- | -- | --
 LIGHTWEIGHT | - | The module is too heavy
 HYGINIC | + | Has no contact with the devotee
-OUTLOOK | + | Looks appealing
+OUTLOOK | + | Looks very good 
 EASY TO USE | ++ | Very easy to use
 STATIONARY | 0 | Is immobile
+SEMI AUTOMATIC | 0 | IT IS SEMI AUTOMATIC 
 SCORE + | 32 |  
 SCORE - | -5 |  
 TOTAL | 27 |  
@@ -383,6 +385,7 @@ HYGINIC | DATUM | for reference
 OUTLOOK | DATUM | for reference
 EASY TO USE | DATUM | for reference
 STATONARY | DATUM | for reference
+SEMI AUTOMATIC | DATUM | for refernce
 SCORE + | 0 |  
 SCORE - | 0 |  
 TOTAL | 0 |  
@@ -457,7 +460,8 @@ LIGHTWEIGHT | + | Is very lightweight
 HYGINIC | - | Its not that hygienic
 OUTLOOK | -- | It is a two piece design doesn’t look appealing
 EASY TO USE | 0 | Very easy to use
-STATINARY | ++ | Very lightweight,can be moved from one spot to another easily
+STATIONARY | ++ | Very lightweight,can be moved from one spot to another easily
+SEMI AUTOMATIC | 0 | It is semi automatic 
 SCORE + | 13 |  
 SCORE - | -23 |  
 TOTAL | -10 |  
@@ -533,6 +537,7 @@ HYGINIC | - | has a hand pump mechanism for the   theertha and has contact with 
 OUTLOOK | 0 | looks practical
 EASY TO USE | - | not easy to use
 STATIONARY | + | it is a two piece unit and can be moved easily
+SEMIAUTOMATIC | 0 | It is semi automatic 
 SCORE + | 9 |  
 SCORE - | -17 |  
 TOTAL | -8 |  
