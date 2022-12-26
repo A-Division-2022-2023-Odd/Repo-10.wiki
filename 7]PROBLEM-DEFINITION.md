@@ -1,5 +1,5 @@
 # Need statement:
-A temple has many devotees visiting each day. Due to increasing no of visitors, it has become difficult to serve theertha and prasadam so the temple priests are in need for a bot which would reduce their work.
+A temple has many devotees visiting each day. Due to increasing number of visitors, it has become difficult to serve theertha and prasadam so the temple priests are in need for a bot which would reduce their work.
 
 ## 1.1 some basic questions and answers:
 <html xmlns:v="urn:schemas-microsoft-com:vml"
@@ -154,7 +154,7 @@ sl.no | OBJECTIVES
 
  PROBLEM DEFINITION VERSION 1.1 (Objective version): 
 
-Design a semi-automatic poojari bot which is user friendly, light weight, stationary and very hygienic. Also the outlook of bot should aesthetically pleasing.
+Design a semi-automatic poojari bot which is user friendly, light weight, stationary and  hygienic. Also the outlook of bot should aesthetically pleasing.
 
 
 ### 1.3 Identifying the constraints:
@@ -216,7 +216,7 @@ td
 sl.no | CONSTRAINTS
 -- | --
 1 | Size of the bot must be 2ft x 2ft x 2ft
-2 | The budget must not exceed 5000 rupees
+2 | The budget should not exceed 5000 rupees
 3 | The bot must take 1 minute to serve each person
 4 | The machine should serve one person at a time
 5 | It should work for 3 hours continuously
@@ -231,7 +231,7 @@ sl.no | CONSTRAINTS
 
 PROBLEM DEFINITION VERSION 1.2 ( Constraint version):
 
-Design a semi-automatic prasadam/theerta serving bot which is light weight, stationary, user friendly and aesthetic. The bot which should be 2ft x 2ft X 2ft in dimensions, must work 3hrs continuously, should serve one person at a time and the budget to build the bot must not exceed 5000 rupees.
+Design a semi-automatic prasadam/theerta serving bot which is light weight, stationary, user friendly, hygienic and aesthetic. The bot which should be 2ft x 2ft X 2ft in dimensions, must work 3hrs continuously, should serve one person at a time and the budget to build the bot should not exceed 5000 rupees.
 
 ### 1.4 Identify the functions:
 <html xmlns:v="urn:schemas-microsoft-com:vml"
@@ -306,7 +306,7 @@ sl.no | FUNCTIONS
 
 PROBLEM DEFINITION VERSION 1.3 (Function version):
 
-Design a semi-automatic poojari bot which is user friendly, light weight, stationary and hygienic. The bot should be 2ft x 2ft x 2ft in dimensions, must work 3hrs continously, should serve one person at a time and the budget to build the bot must not exceed 5000 rupees. Machine should serve prasadam and theerta, must storage facility, should has refill provision, should indicate various steps like start stop and refill and also have sensors.
+Design a semi-automatic poojari bot which is user friendly, light weight, stationary and hygienic. The bot should be 2ft x 2ft x 2ft in dimensions, must work 3hrs continously, should serve one person at a time and the budget to build the bot should not exceed 5000 rupees. Machine should serve prasadam and theerta, must storage facility, should has refill provision, should indicate various steps like start stop and refill and also have sensors.
 
 
 
