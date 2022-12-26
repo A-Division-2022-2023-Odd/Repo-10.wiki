@@ -121,7 +121,7 @@ DESIGN 2:
 MECHANISMS USED :
 Theertha serving-hand sanitizer mechanism
 
-prasad seving - rotatary mechanism 
+prasad serving - rotate mover mechanism 
 
 
 
