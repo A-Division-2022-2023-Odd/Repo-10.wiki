@@ -138,7 +138,7 @@ td
 
 sl.no | OBJECTIVES
 -- | --
-1 | A Bot which is light weight
+1 | The bot should be light weight
 2 | The bot should be hygienic and it should have no contact with devotees
 3 | The Outlook of the bot should be aesthetically pleasing
 4 | The bot should be stationary
@@ -290,12 +290,11 @@ td
 
 sl.no | FUNCTIONS
 -- | --
-1 | Bot which serves prasadam 
-2 | Semi-automatic in nature
-3 | A system which has refill provision
-4 | Indicate the start and end of the process
-5 | Indicate when refill is required
-6 | Bot which serves theertha
+1 | Bot should serve prasadam 
+2 | A system which has refill provision
+3 | Indicate the start and end of the process
+4 | Indicate when refill is required
+5 | Bot should serve theertha
   |  
 
 
@@ -306,7 +305,7 @@ sl.no | FUNCTIONS
 
 PROBLEM DEFINITION VERSION 1.3 (Function version):
 
-Design a semi-automatic poojari bot which is user friendly, light weight, stationary and hygienic. The bot should be 2ft x 2ft x 2ft in dimensions, must work 3hrs continously, should serve one person at a time and the budget to build the bot should not exceed 5000 rupees. Machine should serve prasadam and theerta, must storage facility, should has refill provision, should indicate various steps like start stop and refill and also have sensors.
+Design a semi-automatic poojari bot which is user friendly, light weight, stationary and hygienic. The bot should be 2ft x 2ft x 2ft in dimensions, must work 3hrs continously, should serve one person at a time and the budget to build the bot should not exceed 5000 rupees. Machine should serve prasadam and theertha, must storage facility, should has refill provision, should indicate various steps like start stop and refill and also have sensors.
 
 
 
