@@ -73,7 +73,7 @@ sl.no | Questions | Answer | O/F/C
 13 | How long does the user/client prefer the bot to work?  | The bot should work for 3 hours continuous | Constraint
 14 | Do you need the bot to serve prasadam only or any additional task required? | The bot should serve prasadam and theertha | Function  
 15 | Do you want an indication to refill ?  | Yes | Function
-16 | Does the client require the bot to be automatic or semi automatic? | Semi-Automatic | Function
+16 | Does the client require the bot to be automatic or semi automatic? | Semi-Automatic | objective
 
 
 </body>
