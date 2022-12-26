@@ -385,7 +385,7 @@ HYGINIC | DATUM | for reference
 OUTLOOK | DATUM | for reference
 EASY TO USE | DATUM | for reference
 STATONARY | DATUM | for reference
-SEMI AUTOMATIC | DATUM | for refernce
+SEMI AUTOMATIC | DATUM | for reference
 SCORE + | 0 |  
 SCORE - | 0 |  
 TOTAL | 0 |  
