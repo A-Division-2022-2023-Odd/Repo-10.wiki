@@ -160,7 +160,7 @@ HYGINIC | 9 | + | + | DATUM | - | -
 OUTLOOK | 7 | 0 | + | DATUM | -- | 0
 EASY TO USE | 8 | + | ++ | DATUM | 0 | -
 STATIONARY | 4 | 0 | 0 | DATUM | ++ | +
-SEMI AUTOMATIC | 0 | 0 | DATUM | 0 | 0 
+SEMI AUTOMATIC | 0 | 0 | 0 | DATUM | 0 | 0  
 SCORE + |   | 13 | 32 | 0 | 13 | 9
 SCORE - |   | -5 | -5 | 0 | -23 | -17
 TOTAL |   | 8 | 27 | 0 | -10 | -8
