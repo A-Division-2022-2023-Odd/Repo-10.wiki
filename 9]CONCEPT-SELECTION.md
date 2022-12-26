@@ -555,7 +555,8 @@ DESIGN NUMBER 2:
 
 
 
-![image](https://user-images.githubusercontent.com/119425542/208965511-a1ee9268-d3b2-4add-8257-cea5b39bc7e1.png)
+![209493710-88eadba2-0807-456e-9734-6ff537c91bb7](https://user-images.githubusercontent.com/119517425/209495485-f1458f42-6b8f-4524-8a51-7491ba192a95.png)
+
 
 
 
