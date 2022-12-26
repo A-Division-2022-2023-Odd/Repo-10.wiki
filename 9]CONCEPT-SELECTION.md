@@ -155,10 +155,10 @@ td
 OBJECTIVES | WEIGHTS | DESIGN 1 | DESIGN 2 | DESIGN 3 | DESIGN 4 | DESIGN 5
 -- | -- | -- | -- | -- | -- | --
 LIGHTWEIGHT | 5 | - | - | DATUM | + | +
-HYGINE PARAMETER | 9 | + | + | DATUM | - | -
+HYGINIC | 9 | + | + | DATUM | - | -
 OUTLOOK | 7 | 0 | + | DATUM | -- | 0
 EASY TO USE | 8 | + | ++ | DATUM | 0 | -
-MOBILITY | 4 | 0 | 0 | DATUM | ++ | +
+STATIONARY | 4 | 0 | 0 | DATUM | ++ | +
 SCORE + |   | 13 | 32 | 0 | 13 | 9
 SCORE - |   | -5 | -5 | 0 | -23 | -17
 TOTAL |   | 8 | 27 | 0 | -10 | -8
@@ -229,10 +229,10 @@ td
 OBJECTIVES | DESIGN 1 | JUSTIFICATION
 -- | -- | --
 LIGHTWEIGHT | - | The module is too heavy
-HYGINE PARAMETER | + | Has physical contact with devotee, has a button for theertha
+HYGINIC | + | Has physical contact with devotee, has a button for theertha
 OUTLOOK | 0 | Looks practical
 EASY TO USE | + | Easy to use, has a button for the theertha
-MOBILITY | 0 | Is almost immobile
+STATIONARY | 0 | Is almost immobile
 SCORE + | 13 |  
 SCORE - | -5 |  
 TOTAL | 8 |  
@@ -305,10 +305,10 @@ td
 OBEJECTIVES | DESIGN 2 | JUSTIFICATION
 -- | -- | --
 LIGHTWEIGHT | - | The module is too heavy
-HYGINE PARAMETER | + | Has no contact with the devotee
+HYGINIC | + | Has no contact with the devotee
 OUTLOOK | + | Looks appealing
 EASY TO USE | ++ | Very easy to use
-MOBILITY | 0 | Is immobile
+STATIONARY | 0 | Is immobile
 SCORE + | 32 |  
 SCORE - | -5 |  
 TOTAL | 27 |  
@@ -379,10 +379,10 @@ td
 OBJECTIVES | DESIGN 3 | JUSTIFICATION
 -- | -- | --
 LIGHTWEIGHT | DATUM | for reference
-HYGINE PARAMETER | DATUM | for reference
+HYGINIC | DATUM | for reference
 OUTLOOK | DATUM | for reference
 EASY TO USE | DATUM | for reference
-MOBILITY | DATUM | for reference
+STATONARY | DATUM | for reference
 SCORE + | 0 |  
 SCORE - | 0 |  
 TOTAL | 0 |  
@@ -454,10 +454,10 @@ td
 OBJECTIVES | DESIGN 4 | JUSTIFICATION
 -- | -- | --
 LIGHTWEIGHT | + | Is very lightweight
-HYGINE PARAMETER | - | Its not that hygienic
+HYGINIC | - | Its not that hygienic
 OUTLOOK | -- | It is a two piece design doesn’t look appealing
 EASY TO USE | 0 | Very easy to use
-MOBILITY | ++ | Very lightweight,can be moved from one spot to another easily
+STATINARY | ++ | Very lightweight,can be moved from one spot to another easily
 SCORE + | 13 |  
 SCORE - | -23 |  
 TOTAL | -10 |  
@@ -529,10 +529,10 @@ td
 OBJECTIVES | DESIGN 5 | JUSTIFICATION
 -- | -- | --
 LIGHTWEIGHT | + | it is a very light weight module
-HYGINE PARAMETER | - | has a hand pump mechanism for the   theertha and has contact with the devotee
+HYGINIC | - | has a hand pump mechanism for the   theertha and has contact with the devotee
 OUTLOOK | 0 | looks practical
 EASY TO USE | - | not easy to use
-MOBILITY | + | it is a two piece unit and can be moved easily
+STATIONARY | + | it is a two piece unit and can be moved easily
 SCORE + | 9 |  
 SCORE - | -17 |  
 TOTAL | -8 |  
