@@ -87,6 +87,7 @@ HYGINIC | 9
 OUTLOOK | 7
 EASY TO USE | 8
 STATIONARY | 4
+SEMI AUTOMATIC | 6
 
 
 
@@ -159,6 +160,7 @@ HYGINIC | 9 | + | + | DATUM | - | -
 OUTLOOK | 7 | 0 | + | DATUM | -- | 0
 EASY TO USE | 8 | + | ++ | DATUM | 0 | -
 STATIONARY | 4 | 0 | 0 | DATUM | ++ | +
+SEMI AUTOMATIC | 0 | 0 | DATUM | 0 | 0 
 SCORE + |   | 13 | 32 | 0 | 13 | 9
 SCORE - |   | -5 | -5 | 0 | -23 | -17
 TOTAL |   | 8 | 27 | 0 | -10 | -8
@@ -385,7 +387,7 @@ HYGINIC | DATUM | for reference
 OUTLOOK | DATUM | for reference
 EASY TO USE | DATUM | for reference
 STATONARY | DATUM | for reference
-SEMI AUTOMATIC | DATUM | for reference
+SEMI AUTOMATIC | DATUM | for refernce
 SCORE + | 0 |  
 SCORE - | 0 |  
 TOTAL | 0 |  
