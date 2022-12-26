@@ -132,7 +132,7 @@ prasad serving - rotate mover mechanism
 ![20221221_230645](https://user-images.githubusercontent.com/119425542/209059982-af250763-2e79-48ad-9017-31592c05ebd0.jpg)
 
 DESIGN 3 : 
-theertha serving and prasad serving - crank and rocker mechanism 
+theertha serving and prasad serving - crank and rocker mechanism ,sanitisation
 
 ![IMG-20221221-WA0015](https://user-images.githubusercontent.com/119425542/209059983-2e837a0e-c518-4b5f-9ff1-de73a2310453.jpg)
 
