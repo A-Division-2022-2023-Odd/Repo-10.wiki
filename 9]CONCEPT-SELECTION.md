@@ -572,7 +572,7 @@ DESIGN NUMBER 2:
 
 SL. No. | Subsystem
 -- | --
-1 | indicating
+1 | user interface
 2 | storing
 3 | dispensing
 4 | refilling
@@ -715,24 +715,24 @@ td
 
 
 
-indicating   unit | turn   on the system | indicate   the hand is sensed | indicate   the prasad is dispensed | indicate   the process is completed
--- | -- | -- | -- | --
+| user interface | storing unit | dispensing unit | refilling unit|
+ --|--|--|--
 Spatial | yes | yes | yes | yes
 Data | yes | no | yes | yes
 Material | no | no | no | no
   |   |   |   |  
   |   |   |   |  
-storage   unit | store   prasada | Store   theertha | check   the availability of prasadam/theertha |  
+storage   unit | user interface | dispensing unit| refilling unit|  
 Spatial | yes | no | yes |  
 Data | no | no | yes |  
 Material | yes | no | yes |  
   |   |   |   |  
-dispensing   system | move   prasada from storge unit to dispensing area | move   theertha from storage unit to dispensing unit | dispensing   prasad /theertha |  
+dispensing   system | user interface |storing unit | refilling unit|  
 Spatial | yes | no | yes |  
 Data | yes | no | no |  
 Material | yes | no | yes |  
   |   |   |   |  
-refill   system | indicate   of refill | refill   prasad | refill   theertha |  
+refill   system | user interface | storing unit| dispensing unit|  
 Spatial | yes | yes | yes |  
 Data | yes | no | no |  
 Material | yes | yes | yes |  
