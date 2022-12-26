@@ -89,8 +89,8 @@ remove hand from theertha unit | indicate the process is completed  
 
 
 ## 2.3 Establishing means : Morphological chart
-![s](https://user-images.githubusercontent.com/119550618/208977626-bd3efa4b-bac5-44e1-9c6f-776e83f179da.png)
 
+![s3](https://user-images.githubusercontent.com/119550618/209498345-14831fc2-406b-49c8-8dab-e0de56fd38b3.png)
 
 
 
