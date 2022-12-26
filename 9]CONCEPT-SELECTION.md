@@ -573,9 +573,9 @@ DESIGN NUMBER 2:
 SL. No. | Subsystem
 -- | --
 1 | user interface
-2 | storing
-3 | dispensing
-4 | refilling
+2 | storing unit
+3 | dispensing unit
+4 | refilling unit
 
 <!--EndFragment-->
 </body>
@@ -717,7 +717,7 @@ td
 
 | Sub.1 user interface | storing unit | dispensing unit | refilling unit|
  --|--|--|--
-Spatial | yes | yes | yes | yes
+Spatial | yes | yes |no| no
 Data | yes | no | yes | yes
 Material | no | no | no | no
   |   |   |   |  
@@ -733,7 +733,7 @@ Data | yes | no | no |  
 Material | yes | no | yes |  
   |   |   |   |  
 |Sub.4 refill   system | user interface | storing unit| dispensing unit|  
-Spatial | yes | yes | yes |  
+Spatial | no | yes | no |  
 Data | yes | no | no |  
 Material | yes | yes | yes |  
 
