@@ -715,24 +715,24 @@ td
 
 
 
-| user interface | storing unit | dispensing unit | refilling unit|
+| Sub.1 user interface | storing unit | dispensing unit | refilling unit|
  --|--|--|--
 Spatial | yes | yes | yes | yes
 Data | yes | no | yes | yes
 Material | no | no | no | no
   |   |   |   |  
   |   |   |   |  
-storage   unit | user interface | dispensing unit| refilling unit|  
+|Sub.2 storage   unit | user interface | dispensing unit| refilling unit|  
 Spatial | yes | no | yes |  
 Data | no | no | yes |  
 Material | yes | no | yes |  
   |   |   |   |  
-dispensing   system | user interface |storing unit | refilling unit|  
+|Sub.3 dispensing   system | user interface |storing unit | refilling unit|  
 Spatial | yes | no | yes |  
 Data | yes | no | no |  
 Material | yes | no | yes |  
   |   |   |   |  
-refill   system | user interface | storing unit| dispensing unit|  
+|Sub.4 refill   system | user interface | storing unit| dispensing unit|  
 Spatial | yes | yes | yes |  
 Data | yes | no | no |  
 Material | yes | yes | yes |  
