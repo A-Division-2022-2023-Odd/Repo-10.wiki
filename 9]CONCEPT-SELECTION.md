@@ -155,15 +155,15 @@ td
 
 OBJECTIVES | WEIGHTS | DESIGN 1 | DESIGN 2 | DESIGN 3 | DESIGN 4 | DESIGN 5
 -- | -- | -- | -- | -- | -- | --
-LIGHTWEIGHT | 5 | - | - | DATUM | + | +
-HYGINIC | 9 | + | + | DATUM | - | -
-OUTLOOK | 7 | 0 | + | DATUM | -- | 0
-EASY TO USE | 8 | + | ++ | DATUM | 0 | -
-STATIONARY | 4 | 0 | 0 | DATUM | ++ | +
-SEMI AUTOMATIC | 0 | 0 | 0 | DATUM | 0 | 0  
-SCORE + |   | 13 | 32 | 0 | 13 | 9
-SCORE - |   | -5 | -5 | 0 | -23 | -17
-TOTAL |   | 8 | 27 | 0 | -10 | -8
+LIGHTWEIGHT | 5 | - | DATUM | -| + | +
+HYGINIC | 9 | + | DATUM | -| - | -
+OUTLOOK | 7 | 0 | DATUM | + | -- | 0
+EASY TO USE | 8 | + | DATUM | ++ | 0 | -
+STATIONARY | 4 | 0 | DATUM | 0| ++ | +
+SEMI AUTOMATIC | 0 | 0 | DATUM | 0 | 0 | 0  
+SCORE + |   | 13 | 0 | 32 | 13 | 9
+SCORE - |   | -5 | 0 | -5 | -23 | -17
+TOTAL |   | 8 | 0 | 27 | -10 | -8
 
 
 
