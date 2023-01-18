@@ -59,9 +59,9 @@ SL.NO | NAME | USN
 -- | -- | --
 1 | Mangaldeepti managuli | 01fe22bme030
 2 | Lipika chavan | 01fe22bbt020
-3 | Rishiraj H R | 01fe22bar016
+3 | Prajwal | 01fe22bme038
 4 | Ajeet | 01fe22bcv017
-5 | Prajwal | 01fe22bme038
+5 | Rishiraj H R | 01fe22bar016
 
 
 
