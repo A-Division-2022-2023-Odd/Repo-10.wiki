@@ -1,4 +1,4 @@
-### BATTERY SIZING 
+### MOTOR SIZING 
 Mass=density*volume 
 
 
@@ -27,3 +27,6 @@ T=0.952
 t*1.5=1.42~1.5
 
 DC MOTOR = 200rpm
+
+### BATTERY SIZING 
+For 200rpm DC Motor 12v battery is used. 
