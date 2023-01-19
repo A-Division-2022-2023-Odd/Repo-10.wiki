@@ -62,7 +62,7 @@ SL.NO | MATERIAL WITH WHICH IT      IS MADE UP OF | DESCRIPTION ABOUT      THE 
 -- | -- | -- | -- | --
 1 | Acrylic sheet |   |   | cutting
 2 | Foam sheet |   |   | cutting
-3 | plastic container |   | 2 | bending
+3 | plastic container |   | 4 | bending
 4 | nut and bolt |   |   |  
 5 | dc motor |   |   |  
 6 | dc pump |   |   |  
