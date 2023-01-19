@@ -135,11 +135,13 @@ theertha serving and prasad serving - crank and rocker mechanism ,sanitisation
 ![IMG-20221221-WA0015](https://user-images.githubusercontent.com/119425542/209059983-2e837a0e-c518-4b5f-9ff1-de73a2310453.jpg)
 
 DESIGN 4 :
-theertha serving - crank slider mechanism
+theertha serving - Slider crank mechanism
+
+
+![20230119_132057](https://user-images.githubusercontent.com/119425542/213389924-c78f91c9-d5c9-47b8-9a9a-c371e2e0de44.jpg)
 
 
 
-![20221222_133332](https://user-images.githubusercontent.com/119425542/209087728-2d8c8f26-9874-42b4-b216-375cea817482.jpg)
 
 
 
