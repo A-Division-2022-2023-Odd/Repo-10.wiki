@@ -13,7 +13,7 @@
  THEERTHA DISPENSING 
 ![circuit](https://user-images.githubusercontent.com/119425542/213294170-3dc0c2b5-05ca-4b9d-9425-508813d4c5fe.png)
 
-### 3D MODEL 
+
 
 
 
