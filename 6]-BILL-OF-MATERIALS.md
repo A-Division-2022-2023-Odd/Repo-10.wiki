@@ -67,8 +67,10 @@ SL.NO | MATERIAL WITH WHICH IT      IS MADE UP OF | DESCRIPTION ABOUT      THE 
 5 | dc motor |  200rpm  |   |  
 6 | dc pump |   |   |  
 7 | pipe |   | 2 |  
-
-
+8 | L-clamp  |   |    
+9 | C-channel |   | 2 
+10 | Nylon rod |   | 3
+11 | nylon block |  | 1
 
 </body>
 
