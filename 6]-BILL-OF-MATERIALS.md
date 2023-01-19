@@ -64,7 +64,7 @@ SL.NO | MATERIAL WITH WHICH IT      IS MADE UP OF | DESCRIPTION ABOUT      THE 
 2 | Foam sheet |   |   | cutting
 3 | plastic container |   | 4 | bending
 4 | nut and bolt |   |   |  
-5 | dc motor |   |   |  
+5 | dc motor |  200rpm  |   |  
 6 | dc pump |   |   |  
 7 | pipe |   | 2 |  
 
