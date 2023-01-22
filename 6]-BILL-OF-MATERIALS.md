@@ -1,5 +1,6 @@
-<html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
+### bill of materials 
+
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
 
@@ -46,7 +47,7 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl63
+.xl65
 	{white-space:normal;}
 -->
 
@@ -55,22 +56,26 @@ td
 <body link="#0563C1" vlink="#954F72">
 
 
-### BILL OF MATERIALS
-
 
 SL.NO | MATERIAL WITH WHICH IT      IS MADE UP OF | DESCRIPTION ABOUT      THE PART | QUANTITY      REQUIRED | FABRICATION PROCESS      IF NEEDED
 -- | -- | -- | -- | --
-1 | Acrylic sheet |   |   | cutting
-2 | Foam sheet |   |   | cutting
-3 | plastic container |   | 4 | bending
-4 | nut and bolt |   |   |  
-5 | dc motor |  200rpm  |   |  
-6 | dc pump |   |   |  
-7 | pipe |   | 2 |  
-8 | L-clamp  |   |    
-9 | C-channel |   | 2 
-10 | Nylon rod |   | 3
-11 | nylon block |  | 1
+1 | Arduino board |   |   |  
+2 | IR sensor |   |   |  
+3 | LED light |   | 2 |  
+4 | Acrylic sheet |   |   | cutting
+5 | Foam sheet |   |   | cutting
+6 | plastic container |   | 2 | bending
+7 | nut and bolt |   |   |  
+8 | dc motor | 200rpm |   |  
+9 | dc pump | 12 v dc |   |  
+10 | pipe |   | 2 |  
+11 | nylon rod |   |   |  
+12 | L clamps |   |   |  
+13 | C clamps |   |   |  
+14 | 1k resistor |   |   |  
+15 | Nylon block |   | 1 |  
+
+
 
 </body>
 
