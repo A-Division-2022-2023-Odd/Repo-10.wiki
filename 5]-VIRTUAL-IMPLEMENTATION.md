@@ -1,10 +1,5 @@
 ### 3D MODEL 
- THEERTHA STORAGE AND DISPENSING
-
-![THEERTHA](https://user-images.githubusercontent.com/119425542/213278339-17ca0f59-3213-41df-85d5-e03e0cfc7d7f.png)
-
-PRASAD DISPENSING 
-
+ 
 
 
 
@@ -14,9 +9,12 @@ PRASAD DISPENSING
 
 
 ### CIRCUIT DIAGRAM 
- THEERTHA DISPENSING 
 
 
+
+
+
+![md](https://user-images.githubusercontent.com/119425542/213924067-76ef253d-55e2-4a15-ac3d-8745d6de0fc6.png)
 
 
 
