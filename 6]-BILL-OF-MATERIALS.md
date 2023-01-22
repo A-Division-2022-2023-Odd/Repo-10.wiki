@@ -69,10 +69,10 @@ SL.NO | MATERIAL WITH WHICH IT      IS MADE UP OF | DESCRIPTION ABOUT      THE 
 8 | dc motor | 200rpm |   |  
 9 | dc pump | 12 v dc |   |  
 10 | pipe |   | 2 |  
-11 | nylon rod |   |   |  
+11 | nylon rod |   | 1  |  
 12 | L clamps |   |   |  
-13 | C clamps |   |   |  
-14 | 1k resistor |   |   |  
+13 | C clamps |   |  2 |  
+14 | 1k resistor |   | 2  |  
 15 | Nylon block |   | 1 |  
 
 
