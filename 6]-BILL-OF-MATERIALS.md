@@ -68,7 +68,7 @@ SL.NO | MATERIAL WITH WHICH IT      IS MADE UP OF | DESCRIPTION ABOUT      THE 
 7 | nut and bolt |   |   |  
 8 | dc motor | 200rpm |   |  
 9 | dc pump | 12 v dc |   |  
-10 | pipe |   | 2 |  
+10 | pipe | 42cm and 22cm   | 2 |  
 11 | nylon rod |   | 1  |  
 12 | L clamps |   |   |  
 13 | C clamps |   |  2 |  
