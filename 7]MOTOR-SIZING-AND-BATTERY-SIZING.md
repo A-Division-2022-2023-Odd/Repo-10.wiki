@@ -20,7 +20,7 @@ F=0.136N
 TORQUE= radius*force 
 
 
-T=0.136*7
+T=7*0.136
 
 T=0.952
 T*Factor of safety 
