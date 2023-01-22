@@ -1,5 +1,15 @@
 ### 3D MODEL 
- 
+ THEERTHA STORAGE AND DISPENSING 
+
+
+![Screenshot (14)](https://user-images.githubusercontent.com/119425542/213940377-0c334bf0-f2d3-45ff-a509-4c70cce7b3bd.png)
+
+
+PRASAD DISPENSING MECHANISM
+
+
+
+![3bb3d794-2930-4977-90e7-80f58eea509f](https://user-images.githubusercontent.com/119425542/213940461-95c337de-d1e8-4ba0-b7dc-e2a0b4509a6c.jpg)
 
 
 
