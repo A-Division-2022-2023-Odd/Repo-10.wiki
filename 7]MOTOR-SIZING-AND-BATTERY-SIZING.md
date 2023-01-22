@@ -23,10 +23,10 @@ TORQUE= radius*force
 T=0.136*7
 
 T=0.952
+T*Factor of safety 
 
-t*1.5=1.42~1.5
+T*1.5=1.42~1.5
 
 DC MOTOR = 200rpm
 
-### BATTERY SIZING 
-For 200rpm DC Motor 12v battery is used. 
+
