@@ -12,7 +12,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/manga/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/manga/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-
+<style>
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -47,33 +47,33 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl65
+.xl63
 	{white-space:normal;}
 -->
-
+</style>
 </head>
 
 <body link="#0563C1" vlink="#954F72">
 
 
 
-SL.NO | MATERIAL WITH WHICH IT      IS MADE UP OF | DESCRIPTION ABOUT      THE PART | QUANTITY      REQUIRED | FABRICATION PROCESS      IF NEEDED
+SL.NO | MATERIAL | DESCRIPTION ABOUT      THE PART | QUANTITY      REQUIRED | DIMENSIONS
 -- | -- | -- | -- | --
-1 | Arduino board |   |   |  
-2 | IR sensor |   |   |  
+1 | Arduino board |   | 1 |  
+2 | IR sensor |   | 2 |  
 3 | LED light |   | 2 |  
-4 | Acrylic sheet |   |   | cutting
-5 | Foam sheet |   |   | cutting
-6 | plastic container |   | 2 | bending
-7 | nut and bolt |   |   |  
-8 | dc motor | 200rpm |   |  
+4 | Acrylic sheet |   | 2 | (2cm * 10cm),(7cm * 2cm)
+5 | Foam sheet | For base and casing | 4 sheets (8mm,3mm) |  
+6 | plastic container |   | 2 | (18cm * 30cm)
+7 | nut and bolt |   | 30 |  
+8 | dc motor | 1000RPM |   |  
 9 | dc pump | 12 v dc |   |  
-10 | pipe | 42cm and 22cm   | 2 |  
-11 | nylon rod |   | 1  |  
-12 | L clamps |   |   |  
-13 | C clamps |   |  2 |  
-14 | 1k resistor |   | 2  |  
-15 | Nylon block |   | 1 |  
+10 | pipe |   | 2 |  
+11 | nylon rod |   | 1 | dia=1cm,length=3cm
+12 | L clamps |   | 10 |  
+13 | C clamps |   | 2 | 10cm*6cm
+14 | 1k resistor |   | 1 |  
+15 | Nylon block |   | 1 | (5cm*6cm*6cm)
 
 
 
