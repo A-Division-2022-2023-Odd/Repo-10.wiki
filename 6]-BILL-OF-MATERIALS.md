@@ -71,9 +71,10 @@ SL.NO | MATERIAL | DESCRIPTION ABOUT      THE PART | QUANTITY      REQUIRED | 
 10 | pipe |   | 2 |  
 11 | nylon rod |   | 1 | dia=1cm,length=3cm
 12 | L clamps |   | 10 |  
-13 | C clamps |   | 2 | 10cm*6cm
-14 | 1k resistor |   | 1 |  
-15 | Nylon block |   | 1 | (5cm*6cm*6cm)
+13 | C clamps |   | 2 | 10cm * 6cm
+14 | 1k resistor |   | 2 |  
+15 | Nylon block |   | 1 | (5cm * 6cm * 6cm)
+16 | Single standard wires | for connections  |  | 2m  
 
 
 
