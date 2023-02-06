@@ -74,7 +74,7 @@ SL.NO | MATERIAL | DESCRIPTION ABOUT      THE PART | QUANTITY      REQUIRED | 
 13 | C clamps |   | 2 | 10cm * 6cm
 14 | 1k resistor |   | 2 |  
 15 | Nylon block |   | 1 | (5cm * 6cm * 6cm)
-16 | Single standard wires | for connections  |  | 2m  
+16 | Single strand wires | for connections  |  | 2m  
 
 
 
