@@ -1,5 +1,6 @@
 ### 3D MODEL 
  
+![3D model final](https://user-images.githubusercontent.com/119517425/218369102-51e0344b-e124-446f-bab3-a061f3b66b94.jpg)
 
 
 ### FLOW CHART 
