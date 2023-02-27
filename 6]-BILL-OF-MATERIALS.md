@@ -66,7 +66,7 @@ SL.NO | MATERIAL | DESCRIPTION ABOUT      THE PART | QUANTITY      REQUIRED | 
 5 | Foam sheet | For base and casing | 4 sheets (8mm,3mm) |  
 6 | plastic container |   | 2 | (18cm * 30cm)
 7 | nut and bolt |   | 30 |  
-8 | dc motor | 1000RPM |   |  
+8 | dc motor | 60RPM |   |  
 9 | dc pump | 12 v dc |   |  
 10 | pipe |   | 2 |  
 11 | nylon rod |   | 1 | dia=1cm,length=3cm
