@@ -555,7 +555,8 @@ DESIGN NUMBER 2:
 
 
 
-![20221225_185048](https://user-images.githubusercontent.com/119425542/209478429-9098678d-a32e-412f-95ce-6804ccbed67b.jpg)
+![image](https://user-images.githubusercontent.com/119425542/225997232-7b538850-6ed4-4d80-8845-582d506a1d0f.png)
+
 
 
 ### PRODUCT ARCHITECTURE:
