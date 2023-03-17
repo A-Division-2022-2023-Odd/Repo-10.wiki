@@ -2,35 +2,35 @@
 Mass=density*volume 
 
 
-mass= 155*(0.06m * 0.06m * 0.05m)
+mass= 1.55kg*(0.6m * 0.6m * 0.5m)
    
 
- =0.0279 kg
+ =0.279 kg
 
 
 HORIZONTAL FORCE= co.eff of friction * mass* gravity
 
 
-F= 0.5 * 0.0279 * 9.81
+F= 0.5 * 0.279 * 9.81
 
 
-F=0.136N
+F=1.36N
 
 
 TORQUE= radius*force 
 
 
-T= 2.5*0.136
+T= 2.5*1.36
 
-T=0.34
+T=3.4
 
 T*Factor of safety 
 
 T * 1.5
 
-0.34 * 1.5=0.51
+3.4 * 1.5 = 5.1~3.6
 
-DC MOTOR = 1000rpm
+DC MOTOR = 60rpm
 
 ### ADAPTER SIZING 
 load current used=300mA
