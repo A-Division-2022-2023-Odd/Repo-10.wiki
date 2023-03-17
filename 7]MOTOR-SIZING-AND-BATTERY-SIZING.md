@@ -2,7 +2,7 @@
 Mass=density*volume 
 
 
-mass= 155*(0.06 * 0.06 * 0.05)
+mass= 155*(0.06m * 0.06m * 0.05m)
    
 
  =0.0279 kg
